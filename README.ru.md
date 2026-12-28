@@ -122,7 +122,3 @@ npm run dev
 docker build -t hangeul .
 docker run -e MONGO_URI=... -e SESSION_SECRET=... -p 3000:3000 hangeul
 ```
-
----
-
-*by [WinterWeb](https://winterweb.ru)*
